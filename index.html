@@ -221,7 +221,28 @@ function interactNearest(){if(scene===3){approachGardenResident();return}if(phas
 function keysClear(){for(const k of Object.keys(keys))keys[k]=false;player.walking=false}
 function resetGame(){if(scene===3)resetGardenUI();scene=1;camera={scale:1,x:0,y:0};cameraTransition=null;phase='intro';introIndex=0;scene2IntroIndex=0;scene2TargetDone=false;scene2Happy=false;score=0;materialsOnAlice=false;specialResolved=false;residents.forEach(r=>{r.completed=false;r.received=false});player.x=155;player.y=533;player.facing='left';keysClear();document.querySelector('#complete').classList.remove('show');document.querySelector('#scene2Complete').classList.remove('show');document.querySelector('#wordModal').hidden=true;document.querySelector('#tip').hidden=true;document.querySelector('#mobileGive').textContent='Give materials';document.querySelector('#taskText').textContent='Listen to the organiser’s instructions.';updateStatus();showIntro()}
 document.querySelector('#bubbleNext').onclick=()=>{const action=bubbleNextAction;if(action)action()};document.querySelector('#restart').onclick=resetGame;document.querySelector('#continueScene2').onclick=beginScene2;document.querySelector('#mobileGive').onclick=interactNearest;document.querySelector('#checkWord').onclick=checkWord;document.querySelector('#clearSelection').onclick=()=>resetWordPuzzle();document.querySelector('#wordContinue').onclick=continueFromPuzzle;document.querySelector('#continueAfterScene2').onclick=()=>{document.querySelector('#scene2Complete').classList.remove('show');beginScene3();};
-window.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k))e.preventDefault();if(phase==='gardenPlay'){if(k==='e'&&!e.repeat){approachGardenResident();return}if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright'].includes(k))gardenAutoTarget=null}else if(phase!=='distribution'&&phase!=='scene2Play')return;if(['w','a','arrowup','arrowleft'].includes(k))player.facing='right';if(['s','d','arrowdown','arrowright'].includes(k))player.facing='left';keys[k]=true});window.addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=false});
+const movementKeys = new Set(['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright']);
+window.addEventListener('keydown', e => {
+  const target = e.target;
+  if (e.defaultPrevented || (target instanceof HTMLElement &&
+      (target.isContentEditable || target.closest('input, textarea, select, #chatAssistant')))) return;
+
+  const inGarden = phase === 'gardenPlay';
+  if (!inGarden && phase !== 'distribution' && phase !== 'scene2Play') return;
+
+  const key = e.key.toLowerCase();
+  if (inGarden && key === 'e' && !e.repeat) {
+    approachGardenResident();
+    return;
+  }
+  if (!movementKeys.has(key)) return;
+
+  if (key.startsWith('arrow')) e.preventDefault();
+  if (inGarden) gardenAutoTarget = null;
+  player.facing = ['w', 'a', 'arrowup', 'arrowleft'].includes(key) ? 'right' : 'left';
+  keys[key] = true;
+});
+window.addEventListener('keyup', e => { keys[e.key.toLowerCase()] = false; });
 const blocked=[{x1:0,y1:0,x2:207,y2:398},{x1:411,y1:255,x2:655,y2:326},{x1:817,y1:0,x2:960,y2:397},{x1:185,y1:312,x2:807,y2:505},{x1:188,y1:390,x2:260,y2:474},{x1:320,y1:320,x2:389,y2:389},{x1:414,y1:310,x2:474,y2:378},{x1:644,y1:312,x2:712,y2:389},{x1:798,y1:376,x2:874,y2:470},{x1:245,y1:463,x2:354,y2:548},{x1:437,y1:468,x2:555,y2:548},{x1:635,y1:457,x2:740,y2:544}];
 function isWalkable(x,y){const floor=(y>=510)||(x<=207&&y>=398)||(x>=817&&y>=397)||(x>=207&&x<=817&&y>=274&&y<312);if(!floor)return false;return !blocked.some(r=>x>r.x1&&x<r.x2&&y>r.y1&&y<r.y2)}
 function movePlayer(dx,dy){const step=2.8;const nx=Math.max(20,Math.min(940,player.x+dx*step)),ny=Math.max(265,Math.min(578,player.y+dy*step));if(isWalkable(nx,player.y))player.x=nx;if(isWalkable(player.x,ny))player.y=ny}
