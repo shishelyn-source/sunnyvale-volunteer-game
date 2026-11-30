@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Flat closed shoes">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="97" rx="46" ry="5"/><path class="out" fill="#735744" d="M11 70 Q30 70 42 48 L63 49 Q69 72 88 77 L112 78 Q119 85 112 94 Q105 99 21 97 Q9 94 11 70 Z"/><path class="out" fill="#ad8969" d="M39 68 Q47 53 60 55 Q76 58 81 79 L40 82 Z"/><path class="detail" d="M14 87 L111 87"/>
+</svg>

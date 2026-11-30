@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Comfortable trainers">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="97" rx="47" ry="5"/><path class="out" fill="#f4eee0" d="M12 68 Q29 67 39 48 L55 50 Q61 70 80 74 L108 75 Q119 80 116 91 Q113 97 99 97 L20 97 Q9 93 12 68 Z"/><path class="out" fill="#7f9e9b" d="M39 49 L57 53 L66 75 L35 77 L26 69 Z"/><path class="detail" d="M46 59 L62 65 M43 66 L65 72 M15 85 L112 85"/><path class="detail" d="M73 80 L86 80 M91 80 L103 80"/>
+</svg>

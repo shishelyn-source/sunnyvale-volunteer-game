@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Loose-sleeved top">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="101" rx="36" ry="6"/><path class="out" fill="#d5a5a2" d="M43 17 L27 24 L3 55 L16 72 L37 55 L35 94 Q64 101 93 94 L91 55 L112 72 L125 55 L101 24 L85 17 L75 26 L53 26 Z"/><path class="out" fill="#f3c4b5" d="M51 17 Q64 34 77 17 L72 13 L56 13 Z"/><path class="detail" d="M36 88 Q64 96 92 88"/>
+</svg>

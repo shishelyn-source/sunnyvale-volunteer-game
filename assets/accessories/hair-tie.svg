@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Hair tie">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="93" rx="28" ry="5"/><ellipse cx="64" cy="52" rx="30" ry="27" fill="#9a6b55" class="out"/><ellipse cx="64" cy="52" rx="20" ry="17" fill="#f4dfc3" class="out"/><path class="detail" d="M42 31 Q64 20 86 31 M39 65 Q64 82 89 65"/>
+</svg>

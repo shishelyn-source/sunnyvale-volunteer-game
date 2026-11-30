@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Smart trousers">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="102" rx="30" ry="5"/><path class="out" fill="#59616c" d="M37 12 L91 12 L88 43 L84 95 L65 95 L62 48 L58 95 L39 95 L40 43 Z"/><path class="detail" d="M38 31 L90 31 M64 17 L64 45 M48 19 L48 24 M80 19 L80 24"/>
+</svg>

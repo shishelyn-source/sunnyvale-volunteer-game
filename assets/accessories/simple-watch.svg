@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Simple watch">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<path class="out" fill="#b47b50" d="M52 5 L76 5 L76 38 L52 38 Z M52 73 L76 73 L76 106 L52 106 Z"/><circle class="out" cx="64" cy="55" r="27" fill="#e9d8b8"/><circle cx="64" cy="55" r="20" fill="#fff5df" stroke="#8c6b4c" stroke-width="2"/><path class="detail" d="M64 55 L64 40 M64 55 L76 61"/>
+</svg>

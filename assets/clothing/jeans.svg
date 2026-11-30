@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Clean jeans">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="102" rx="30" ry="5"/><path class="out" fill="#6685a8" d="M37 12 L91 12 L88 42 L85 95 L66 95 L63 48 L58 95 L39 95 L40 42 Z"/><path class="detail" d="M38 31 L90 31 M64 17 L64 44 M44 39 L54 39 M73 39 L84 39 M43 91 L56 91 M70 91 L82 91"/>
+</svg>

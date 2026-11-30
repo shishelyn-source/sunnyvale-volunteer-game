@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Simple cardigan">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="101" rx="36" ry="6"/><path class="out" fill="#ead5a9" d="M44 17 L27 25 L11 49 L22 61 L35 48 L36 92 Q64 99 92 92 L93 48 L106 61 L117 49 L101 25 L84 17 L72 25 L56 25 Z"/><path class="out" fill="#fff0d6" d="M48 18 L64 33 L80 18 L73 14 L55 14 Z"/><path class="detail" d="M64 33 L64 91 M59 47 L59 51 M59 63 L59 67 M59 78 L59 82"/>
+</svg>

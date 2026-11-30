@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Sweets for residents">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="100" rx="34" ry="5"/><path class="out" fill="#d87576" d="M33 31 L95 31 L88 91 L40 91 Z"/><path class="out" fill="#edaa69" d="M33 31 L19 18 L38 21 L45 31 M95 31 L109 18 L90 21 L83 31"/><path class="detail" d="M45 47 Q64 37 83 47 L78 69 Q64 78 50 69 Z"/>
+</svg>

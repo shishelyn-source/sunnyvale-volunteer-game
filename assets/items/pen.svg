@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Pen">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="99" rx="30" ry="4"/><g transform="rotate(-35 64 55)"><rect class="out" x="55" y="8" width="18" height="77" rx="4" fill="#6385a4"/><path class="out" fill="#e8d7b5" d="M55 85 L73 85 L64 105 Z"/><rect x="55" y="8" width="18" height="10" rx="3" fill="#b7c8ce" stroke="#49372c" stroke-width="3"/><path class="detail" d="M64 20 L64 78"/></g>
+</svg>

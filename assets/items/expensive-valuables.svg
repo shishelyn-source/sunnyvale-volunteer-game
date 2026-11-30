@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Expensive valuables">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="101" rx="38" ry="5"/><rect class="out" x="22" y="26" width="84" height="61" rx="8" fill="#bca16c"/><rect class="out" x="32" y="35" width="64" height="43" rx="5" fill="#e6d6ad"/><path class="out" fill="#d6b575" d="M44 27 L64 9 L84 27"/><path class="detail" d="M55 57 L73 57 M64 48 L64 67"/>
+</svg>

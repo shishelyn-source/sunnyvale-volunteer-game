@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Mobile phone">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="102" rx="24" ry="5"/><rect class="out" x="39" y="7" width="50" height="91" rx="9" fill="#404d5b"/><rect x="45" y="16" width="38" height="69" rx="3" fill="#b8d2d5"/><path d="M50 25 L78 25 L78 60 L50 60 Z" fill="#dce9df"/><circle cx="64" cy="91" r="3" fill="#f2eadc"/>
+</svg>

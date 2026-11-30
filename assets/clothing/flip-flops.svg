@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Flip-flops">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="98" rx="44" ry="4"/><path class="out" fill="#e8c67f" d="M20 20 Q47 12 58 35 Q70 56 65 88 Q61 102 42 97 Q23 90 18 62 Q14 39 20 20 Z"/><path class="out" fill="#e8c67f" d="M71 20 Q98 12 109 35 Q121 56 116 88 Q112 102 93 97 Q74 90 69 62 Q65 39 71 20 Z"/><path class="out" fill="none" d="M42 25 Q47 44 43 55 M42 25 L55 51 M93 25 Q98 44 94 55 M93 25 L106 51"/>
+</svg>

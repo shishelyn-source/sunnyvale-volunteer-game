@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Unapproved gifts">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="101" rx="34" ry="5"/><rect class="out" x="30" y="43" width="68" height="53" rx="5" fill="#d7827b"/><rect class="out" x="26" y="35" width="76" height="14" rx="3" fill="#e6b46d"/><rect x="57" y="35" width="14" height="61" fill="#f6d79a" stroke="#49372c" stroke-width="2"/><path class="out" fill="#e6b46d" d="M64 35 Q34 2 38 29 Q42 41 64 35 Q86 2 90 29 Q86 41 64 35 Z"/>
+</svg>

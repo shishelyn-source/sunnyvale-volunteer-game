@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Plain polo shirt">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="101" rx="36" ry="6"/><path class="out" fill="#78aeb0" d="M43 18 L28 25 L12 49 L23 60 L34 49 L35 91 Q64 101 93 91 L94 49 L105 60 L116 49 L100 25 L85 18 L75 26 L53 26 Z"/><path class="out" fill="#e7eee3" d="M48 18 L64 32 L80 18 L72 13 L56 13 Z"/><path class="detail" d="M64 32 L64 52 M59 41 L59 45 M69 41 L69 45"/><path class="detail" d="M39 89 Q64 95 89 89"/>
+</svg>

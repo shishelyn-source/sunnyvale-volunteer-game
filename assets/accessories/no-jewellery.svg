@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="No extra jewellery">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<circle class="out" cx="64" cy="52" r="34" fill="#dce7d7"/><path class="out" fill="none" d="M45 52 L58 65 L85 37"/><path class="detail" d="M35 88 L93 88"/>
+</svg>

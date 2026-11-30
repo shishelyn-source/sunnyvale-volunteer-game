@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Water bottle">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="103" rx="24" ry="5"/><rect class="out" x="43" y="23" width="42" height="77" rx="11" fill="#8bb7ba"/><rect class="out" x="52" y="10" width="24" height="17" rx="4" fill="#d6e5dc"/><rect class="out" x="52" y="5" width="24" height="8" rx="2" fill="#678c89"/><path class="detail" d="M49 46 L79 46 M49 69 L79 69"/>
+</svg>

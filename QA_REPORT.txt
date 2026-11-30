@@ -1,0 +1,33 @@
+QA REPORT
+=========
+
+Source used: the latest supplied index(2).html plus the user's uploaded backgrounds and character PNGs.
+
+Checks completed:
+- HTML parsed successfully.
+- Preparation controller JavaScript passed `node --check`.
+- All referenced local image/script assets were present.
+- Preparation flow tested: welcome -> outfit -> accessories -> backpack -> sign-in -> existing Scene 1.
+- Scene 1 transition tested.
+- Scene 2 flow tested: camera transition -> resident dialogue -> LOVE puzzle -> successful answer -> resident reaction -> completion.
+- Sign-out form tested with Name, Time In and Time Out.
+- Time In / Time Out register data rendered correctly in the test.
+- Browser page reported no JavaScript page errors in the scripted flow tests.
+- Mobile viewport test at 390px width: no horizontal overflow and no JavaScript page errors.
+
+Notes:
+- The preparation score is separate from the existing Scene 1 decision score.
+- The attendance register values are held only in the current page session; they are not sent to a server or saved permanently.
+- The outfit/accessory guidance is general. The actual social hub's dress code and organiser instructions take priority.
+
+SCENE 3 UPDATE – GARDEN CHALLENGE
+================================
+- Preserved the original preparation, Scene 1 and Scene 2 assets and game flow.
+- Added the supplied garden background (cropped its outer picture frame), using the existing Alice, resident and organiser sprites.
+- Main JavaScript, preparation.js and garden.js passed Node syntax checks.
+- Chromium browser test: preparation -> register -> Scene 1 -> Scene 2 puzzle -> Scene 3 -> final register. Earlier scene resident positioning was accelerated programmatically during this test.
+- Verified mouse interaction on the garden canvas, automatic approach, physical arrow-key movement, E interaction and Approach resident button.
+- Verified four sets of responses: all safe (+3), all unsafe (-3), and both mixed patterns (+1 / -1). Checked every answer branch, cumulative decision score, feedback, duplicate-score protection, and review results.
+- Verified time-out validation, successful sign-out, and final completion title.
+- Desktop (1280px) and mobile (390px) browser tests passed; no JavaScript page errors or horizontal overflow in the tested garden flow.
+- Local file and localhost navigation are blocked by the testing environment, so the browser tests used a temporary in-memory copy of the game with the same logic, embedded and downscaled image assets. The delivered project retains the original full-resolution assets and standard relative paths. Direct navigation of the packaged file should also be checked in the user's browser.

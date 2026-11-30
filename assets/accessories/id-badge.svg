@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Volunteer ID badge">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<path class="out" fill="none" d="M49 8 L79 8 L79 26 L49 26 Z"/><path class="out" fill="#d8e2d5" d="M45 25 L83 25 L88 88 L40 88 Z"/><rect x="49" y="34" width="30" height="25" rx="3" fill="#fff4df" stroke="#49372c" stroke-width="3"/><circle cx="64" cy="43" r="6" fill="#d5a078"/><path d="M54 55 Q64 47 74 55" fill="#7b9d91" stroke="#49372c" stroke-width="2"/><path class="detail" d="M50 68 L78 68 M54 76 L74 76"/>
+</svg>

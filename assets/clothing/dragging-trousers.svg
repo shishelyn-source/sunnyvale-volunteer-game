@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Overlong trousers">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="105" rx="34" ry="5"/><path class="out" fill="#89818a" d="M34 10 L94 10 L92 45 L103 102 L65 102 L62 50 L53 102 L17 102 L39 44 Z"/><path class="detail" d="M34 29 L94 29 M64 16 L64 45 M21 91 L51 91 M69 91 L99 91"/>
+</svg>

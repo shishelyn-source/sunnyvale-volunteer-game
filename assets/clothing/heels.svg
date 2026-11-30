@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="High heels">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="99" rx="43" ry="4"/><path class="out" fill="#b75e65" d="M10 73 Q29 70 45 47 L64 52 Q72 72 93 78 L112 81 Q120 87 111 94 L25 95 Q13 92 10 73 Z"/><path class="out" fill="#8f4551" d="M93 78 L103 98 L108 98 L103 78"/><path class="detail" d="M15 87 L114 87"/>
+</svg>

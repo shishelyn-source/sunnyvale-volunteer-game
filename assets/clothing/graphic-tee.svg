@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 112" role="img" aria-label="Graphic T-shirt">
+<defs><style>
+.out{stroke:#49372c;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.detail{stroke:#74543d;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.shadow{fill:#6b4c37;opacity:.16}
+</style></defs>
+<ellipse class="shadow" cx="64" cy="101" rx="36" ry="6"/><path class="out" fill="#fff0d7" d="M45 18 L28 24 L11 48 L22 60 L35 48 L36 91 Q64 99 92 91 L93 48 L106 60 L117 48 L100 24 L83 18 L73 26 L55 26 Z"/><path class="out" fill="#f5a36d" d="M53 39 L75 39 L82 49 L64 65 L46 49 Z"/><path class="detail" d="M50 72 L78 72"/>
+</svg>
