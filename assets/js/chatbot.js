@@ -20,6 +20,12 @@
     { keys:['medicine','medication','tablet','pill','dose','prescription','药','药物','吃药'], critical:true, text:'A volunteer should not give or handle medication unless their role, training and authorisation explicitly allow it. Ask a staff member to help, and do not guess about medicine or doses.\n\nYou could say: “I’m not authorised to help with medication, but I’ll find a staff member for you.”' },
     { keys:['phone number','address','where do you live','personal information','private information','school','social media','contact detail','住址','电话号码','隐私'], critical:true, text:'Keep your personal contact, school and home details private. Stay friendly and continue chatting in the hub or through approved channels. Ask the organiser if you are unsure about a boundary.\n\nYou could say: “I keep those details private, but I’m happy to chat with you here.”' },
     { keys:['go home','wants to go home','want to go home','crying','angry','upset','distressed','回家','哭','生气'], critical:true, text:'Stay calm, listen and acknowledge how the resident feels. Do not argue or promise something you cannot control. Offer reassurance and promptly tell the organiser or a staff member, especially if the resident is distressed or may be unsafe.\n\nYou could say: “It sounds like you really want to be home. I’m here with you, and I’ll ask a staff member to come over.”' },
+    {
+      keys: ['食物', '零食', '饮料', '喂饭', '吞咽'],
+      pattern: /\b(?:foods?|meals?|snacks?|refreshments?|drinks?|water|eat(?:ing)?|feed(?:ing)?|swallow(?:ing)?|sandwich(?:es)?|biscuits?|tea|coffee)\b/,
+      critical: true,
+      text: 'If a resident asks for food or a drink, acknowledge their request and check with the organiser first. You can bring an approved snack or drink if it is part of your volunteer role and staff confirm it is suitable for the resident’s allergies, diet and swallowing needs. If the resident needs help eating or drinking, ask staff to assist. Only help them eat or drink directly if you are trained and authorised.\n\nYou could say: “Of course, I’ll check with the organiser and see what we can bring you.”'
+    },
     { keys:['repeat','repeatedly','same story','same question','again and again','repeating','重复','总是问'], critical:false, text:'Be patient. Listen as if it is the first time, respond kindly and avoid making the person feel embarrassed. They may enjoy telling a familiar story.' },
     { keys:['refuse','does not want','doesn’t want','no thank','decline','independence','拒绝','不想参加'], critical:false, text:'Respect their choice and independence. Do not pressure or force them to join in. You can leave the activity available and offer again later if it feels appropriate.' },
     { keys:['quiet','silent','not talking','does not talk','doesn’t talk','no conversation','不说话','安静'], critical:false, text:'Give them space and respect their preference. You can offer a gentle greeting or a simple choice, then let them enjoy the activity quietly. Check in later without pressure.' },
@@ -38,8 +44,12 @@
     const q = question.toLowerCase();
     let best = null, score = 0;
     for (const entry of guide) {
-      const hits = entry.keys.filter(key => q.includes(key)).length;
-      if (hits > score) { best = entry; score = hits; }
+      const hits = entry.keys.filter(key => q.includes(key)).length + Number(entry.pattern?.test(q) ?? false);
+      if (!hits) continue;
+      if (!best || (entry.critical && !best.critical) || (entry.critical === best.critical && hits > score)) {
+        best = entry;
+        score = hits;
+      }
     }
     return best;
   }
